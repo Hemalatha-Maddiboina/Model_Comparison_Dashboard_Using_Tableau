@@ -1,0 +1,156 @@
+📊 Model Comparison Dashboard using Iris Dataset
+
+Evaluation Metrics Visualization using Tableau (Python + Google Colab)
+
+📌 Project Overview
+
+This project focuses on training and comparing multiple machine learning classification models using the Iris dataset and visualizing their evaluation metrics using Tableau.
+The models are trained in Google Colab using Python, and the evaluation results are exported as a CSV file, which is then used to create an interactive Tableau dashboard.
+
+🎯 Objectives
+
+Train multiple machine learning models on the Iris dataset
+
+Evaluate models using standard performance metrics
+
+Analyze model performance using confusion matrices
+
+Export evaluation results for visualization
+
+Build an interactive Tableau dashboard for comparison
+
+📂 Project Workflow
+Google Colab (Python)
+       ↓
+Train ML Models
+       ↓
+Evaluate Metrics
+       ↓
+Generate CSV File
+       ↓
+Tableau Dashboard Visualization
+
+📊 Dataset Used
+
+Iris Dataset
+
+150 samples
+
+3 classes: Setosa, Versicolor, Virginica
+
+4 features:
+
+Sepal Length
+
+Sepal Width
+
+Petal Length
+
+Petal Width
+
+Clean and well-balanced dataset
+
+🤖 Machine Learning Models Implemented
+
+Decision Tree
+
+Random Forest
+
+Support Vector Machine (SVM)
+
+Logistic Regression
+
+K-Nearest Neighbors (KNN)
+
+Naive Bayes
+
+XGBoost
+
+LightGBM
+
+📈 Evaluation Metrics
+
+Each model is evaluated using the following metrics:
+
+Accuracy
+
+Precision
+
+Recall
+
+F1 Score
+
+Training Time
+
+Additionally, a Confusion Matrix is generated for each model to analyze class-wise performance.
+
+🧪 Tools & Technologies Used
+
+Python
+
+Google Colab
+
+Scikit-learn
+
+XGBoost
+
+LightGBM
+
+Pandas & NumPy
+
+Matplotlib / Seaborn
+
+Tableau Desktop
+
+📁 Project Structure
+Model-Comparison-Dashboard/
+│
+├── model_training.ipynb        # Google Colab notebook
+├── iris_model_comparison.csv  # Evaluation metrics for Tableau
+├── tableau_dashboard.twbx     # Tableau dashboard file
+├── README.md                  # Project documentation
+
+📊 Tableau Dashboard
+
+The Tableau dashboard provides:
+
+Model-wise accuracy comparison
+
+Precision, Recall, and F1-score visualization
+
+Training time comparison
+
+Interactive filters for model selection
+
+This visualization helps in easy and effective model comparison.
+
+🚀 How to Run the Project
+Step 1: Run in Google Colab
+
+Open model_training.ipynb in Google Colab
+
+Run all cells
+
+The CSV file iris_model_comparison.csv will be generated
+
+Step 2: Visualize in Tableau
+
+Open Tableau Desktop
+
+Import the CSV file
+
+Create comparison charts
+
+Build an interactive dashboard
+
+🏁 Conclusion
+
+This project demonstrates the importance of evaluating multiple machine learning models before selecting the best one. Ensemble models such as Random Forest, XGBoost, and LightGBM showed superior performance, while simpler models provided faster training times. Tableau visualization made the comparison intuitive and interactive, enabling better decision-making.
+
+
+
+👤 Author
+Maddiboina Hemalatha
+maddiboinahema@gmail.com
+
+Machine Learning & Data Visualization
